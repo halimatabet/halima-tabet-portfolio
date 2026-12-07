@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 3,
+  "personal": {
+    "name": "Halima Tabet",
+    "title": "Computer Science student",
+    "availability": "Open to internships",
+    "showGithubStats": true,
+    "photoUrl": "",
+    "photoX": 50,
+    "photoY": 50,
+    "photoZoom": 1,
+    "bio": "I'm a third-year Computer Science student who enjoys building small tools that make everyday life a little easier. I'm looking for an internship where I can learn from a kind, curious team.",
+    "email": "halimatabet20@gmail.com",
+    "location": "bba",
+    "linkedin": "",
+    "github": "",
+    "otherLinks": []
+  },
+  "education": [
+    {
+      "id": "education-f8d6af92-3317-4c0b-b218-6bf23fe917a7",
+      "institution": "University of constontine",
+      "degree": "urbanisme",
+      "graduationYear": 2026,
+      "description": "Relevant modules: Data Structures, Web Development, Databases."
+    }
+  ],
+  "experience": [],
+  "skills": [
+    {
+      "id": "skill-179244fb-8b0d-48fc-8b77-04884ed53799",
+      "name": "",
+      "proficiency": "Advanced"
+    },
+    {
+      "id": "skill-ef7f9f35-2158-4b35-8a73-42671cc5cdf6",
+      "name": "React",
+      "proficiency": "Intermediate"
+    },
+    {
+      "id": "skill-665475c7-1096-4cda-a164-77a8b40174ea",
+      "name": "Python",
+      "proficiency": "Intermediate"
+    },
+    {
+      "id": "skill-9b2b76b4-8f84-4c8b-8325-91d87e88e34b",
+      "name": "Git",
+      "proficiency": "Beginner"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-517b3101-1ee3-45c0-98bb-f632a38c803b",
+      "title": "Campus events app",
+      "description": "A mobile-friendly web app that lists student events and lets clubs post updates. Built with React and Firebase.",
+      "links": [
+        {
+          "id": "link-8c678494-f910-4861-899c-b690d7c44b34",
+          "label": "Live demo",
+          "url": "https://campus-events.example.com"
+        },
+        {
+          "id": "link-aaa29384-c5e6-4ab4-b5c8-a57fd25a8f68",
+          "label": "Source",
+          "url": "https://github.com/amina-yusuf/campus-events"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "React",
+        "Firebase",
+        "TypeScript"
+      ],
+      "startDate": "2025",
+      "endDate": "",
+      "featured": true
+    },
+    {
+      "id": "project-927430fd-76e0-4cdb-ac37-41761bb6135a",
+      "title": "Study timer",
+      "description": "A tiny focus timer with a Pomodoro mode and simple stats. My first project using TypeScript.",
+      "links": [
+        {
+          "id": "link-2f37527f-18a1-4ec1-91de-8bd7c1018327",
+          "label": "Source",
+          "url": "https://github.com/amina-yusuf/study-timer"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "TypeScript",
+        "CSS"
+      ],
+      "startDate": "2024",
+      "endDate": "",
+      "featured": false
+    }
+  ],
+  "publications": [],
+  "certifications": [
+    {
+      "id": "certification-c17b22ef-960a-402e-be12-f7df98c35f85",
+      "name": "Responsive Web Design",
+      "issuer": "freeCodeCamp",
+      "year": 2026,
+      "url": "https://freecodecamp.example.com/cert"
+    }
+  ],
+  "awards": [
+    {
+      "id": "award-2e1500ea-15dc-43b1-abbb-851cdd4c6ef5",
+      "title": "",
+      "issuer": "University of constontine",
+      "year": 2026,
+      "description": "Awarded for the campus events app at the end-of-year showcase."
+    }
+  ],
+  "customSections": [],
+  "visibility": {
+    "hero": true,
+    "about": true,
+    "education": true,
+    "experience": true,
+    "skills": true,
+    "projects": true,
+    "publications": true,
+    "certifications": true,
+    "awards": true,
+    "custom": true,
+    "contact": true
+  },
+  "sectionOrder": [
+    "about",
+    "education",
+    "experience",
+    "skills",
+    "projects",
+    "publications",
+    "certifications",
+    "awards",
+    "custom",
+    "contact"
+  ],
+  "sectionTitles": {},
+  "theme": {
+    "template": "modern",
+    "primaryColor": "#4f46e5",
+    "fontSet": "system",
+    "background": "mesh",
+    "colorMode": "light",
+    "surfaceRadius": "rounded",
+    "density": "comfortable",
+    "showNav": true,
+    "heroStyle": "classic"
+  },
+  "updatedAt": "2026-12-07T09:20:13.985Z"
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://halimatabet.github.io/halima-tabet-portfolio/sitemap.xml
